@@ -1,0 +1,2 @@
+ALTER TABLE `userPrayerSessions` DROP INDEX `userPrayerSessions_user_topic_unique`;--> statement-breakpoint
+CREATE INDEX `userPrayerSessions_user_topic_idx` ON `userPrayerSessions` (`userId`,`topicId`);
